@@ -1,0 +1,1 @@
+[[K̄ĥā phraxngkh̒ mxng]] [[dū khn lameid]] [[d̂wy khwām chingchạng]]
