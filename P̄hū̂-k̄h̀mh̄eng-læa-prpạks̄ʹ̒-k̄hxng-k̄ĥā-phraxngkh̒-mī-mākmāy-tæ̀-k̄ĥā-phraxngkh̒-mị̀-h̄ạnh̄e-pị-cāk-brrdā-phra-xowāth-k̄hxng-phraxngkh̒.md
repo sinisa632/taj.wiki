@@ -1,1 +1,1 @@
-[[P̄hū̂]] [[k̄h̀mh̄eng]] [[læa]] [[prpạks̄]]ʹ̒ [[k̄hxng]] [[k̄ĥā]] [[phraxngkh̒]] [[mī]] [[mākmāy]] [[tæ̀]] [[k̄ĥā]] [[phraxngkh̒]] [[mị̀]] [[h̄ạnh̄e]] [[pị]] [[cāk]] [[brrdā]] [[phra]] [[xowāth]] [[k̄hxng]] [[phraxngkh̒]]
+[[P̄hū̂]] [[k̄h̀mh̄eng]] [[læa]] [[prpạks̄ʹ̒]] [[k̄hxng]] [[k̄ĥā]] [[phraxngkh̒]] [[mī]] [[mākmāy]] [[tæ̀]] [[k̄ĥā]] [[phraxngkh̒]] [[mị̀]] [[h̄ạnh̄e]] [[pị]] [[cāk]] [[brrdā]] [[phra]] [[xowāth]] [[k̄hxng]] [[phraxngkh̒]]
