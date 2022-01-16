@@ -1,0 +1,1 @@
+# [[c]][[hingchạn]] [[chingchạ]][[n]]
