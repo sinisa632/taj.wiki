@@ -1,0 +1,1 @@
+# [[h]][[ingchạng]] [[hingchạn]][[g]]
