@@ -1,0 +1,1 @@
+[[dū]] [[khn lameid]]
