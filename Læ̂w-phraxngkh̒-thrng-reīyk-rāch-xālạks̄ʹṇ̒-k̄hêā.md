@@ -1,0 +1,1 @@
+[[Læ̂w phraxngkh̒ thrng reīyk rāch xālạks̄ʹṇ̒]] [[k̄hêā]]
