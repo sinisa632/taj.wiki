@@ -1,0 +1,1 @@
+# [[chn]] [[thuk chāti]]
