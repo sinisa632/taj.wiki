@@ -1,0 +1,1 @@
+# [[s̄]][[muh̄theṣ̄āp̣hibāl]] [[s̄muh̄theṣ̄āp̣hibā]][[l]]
