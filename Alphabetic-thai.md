@@ -35,11 +35,9 @@ Alphabetic
 [[พ]]	พ พาน	pho phan	phan	ph	p	[pʰ]	[p̚]	low
 [[ฟ]]	ฟ ฟัน	fo fan	teeth	f	p	[f]	[p̚]	low
 [[ภ]]	ภ สำเภา	pho sam-phao	junk	ph	p	[pʰ]	[p̚]	low
-[[ม]]	ม ม้า	mo ma	horse	m	m	[m]	[m]	low
-[[ย]]	ย ยักษ์	yo yak	giant, yaksha	y	–
-or n[e]	[j]	–
-or [n]	low
-[[ร]]	[[ร เรือ]]	ro ruea	boat	r	n	[r]	[n]	low
+[[ม]]	ม ม้า	mo ma	horse	m	m	[m]	[m]	|low|
+|[[ย]]	|ย ยักษ์	|yo yak	|giant, yaksha	|y	– or n[e]|	[j]	–or [n]	|low|
+|[[ร]]	|[[ร เรือ]]	|ro ruea|	boat|	r|	n|	[r]|	[n]|	low|
 [[ล]]	[[ล ลิง]]	lo ling	monkey	l	n	[l]	[n]	low
 [[ว]]	[[ว แหวน]]	wo waen	ring	w	–[f]	[w]	–	low
 [[ศ]]	[[ศ ศาลา]]	so sala	pavilion, sala	s	t	[s]	[t̚]	high
