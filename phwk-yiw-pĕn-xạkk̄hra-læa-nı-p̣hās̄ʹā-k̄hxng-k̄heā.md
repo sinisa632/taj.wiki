@@ -1,0 +1,1 @@
+[[phwk]] [[yiw pĕn xạkk̄hra læa nı p̣hās̄ʹā k̄hxng k̄heā]]
