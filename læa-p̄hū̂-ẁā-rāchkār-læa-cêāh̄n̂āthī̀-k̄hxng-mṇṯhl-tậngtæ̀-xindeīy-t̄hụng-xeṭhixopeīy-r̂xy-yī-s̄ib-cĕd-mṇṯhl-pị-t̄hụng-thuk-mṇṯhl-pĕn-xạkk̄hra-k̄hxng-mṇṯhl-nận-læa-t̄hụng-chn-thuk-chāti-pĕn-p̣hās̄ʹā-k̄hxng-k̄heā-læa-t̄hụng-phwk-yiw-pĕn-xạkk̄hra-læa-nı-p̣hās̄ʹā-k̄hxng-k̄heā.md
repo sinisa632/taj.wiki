@@ -1,0 +1,1 @@
+[[læa]] [[p̄hū̂ ẁā rāchkār læa cêāh̄n̂āthī̀ k̄hxng mṇṯhl tậngtæ̀ xindeīy t̄hụng xeṭhixopeīy r̂xy yī s̄ib cĕd mṇṯhl pị t̄hụng thuk mṇṯhl pĕn xạkk̄hra k̄hxng mṇṯhl nận læa t̄hụng chn thuk chāti pĕn p̣hās̄ʹā k̄hxng k̄heā læa t̄hụng phwk yiw pĕn xạkk̄hra læa nı p̣hās̄ʹā k̄hxng k̄heā]]
