@@ -1,0 +1,1 @@
+[[t̄hụng]] [[chn thuk chāti pĕn p̣hās̄ʹā k̄hxng k̄heā læa t̄hụng phwk yiw pĕn xạkk̄hra læa nı p̣hās̄ʹā k̄hxng k̄heā]]
