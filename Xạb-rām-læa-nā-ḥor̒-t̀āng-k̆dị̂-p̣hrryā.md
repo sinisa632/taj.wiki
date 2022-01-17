@@ -1,0 +1,1 @@
+# [[Xạb rām læa]] [[nā ḥor̒ t̀āng]] [[k̆dị̂ p̣hrryā]]
