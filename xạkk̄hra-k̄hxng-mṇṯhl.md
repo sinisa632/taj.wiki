@@ -1,0 +1,1 @@
+# [[xạkk̄hra]] [[k̄hxng mṇṯhl]]
