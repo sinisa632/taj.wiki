@@ -1,1 +1,1 @@
-# [[t]][heṣ̄āp̣hib]] [[theṣ̄āp̣hi]][[b]]
+# [[t]][[heṣ̄āp̣hib]] [[theṣ̄āp̣hi]][[b]]
