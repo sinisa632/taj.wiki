@@ -1,0 +1,1 @@
+[[Læ̂w phraxngkh̒ thrng reīyk rāch xālạks̄ʹṇ̒ k̄hêā mā nı welā nận nı deụ̄xn thī̀ s̄ām sụ̀ng pĕn deụ̄xn s̄i]] [[wạn]]
