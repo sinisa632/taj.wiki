@@ -30,9 +30,9 @@ Alphabetic
 [[น]]	น หนู	no nu	mouse	n	n	[n]	[n]	low
 [[บ]]	บ ใบไม้	bo baimai	leaf	b	p	[b]	[p̚]	mid
 [[ป]]	ป ปลา	po pla	fish	p	p	[p]	[p̚]	mid
-[[ผ]]	ผ ผึ้ง	pho phueng	bee	ph	 –	[pʰ]	–	high
-[[ฝ]]	ฝ ฝา	fo fa	lid	f	 –	[f]	–	high
-[[พ]]	พ พาน	pho phan	phan	ph	p	[pʰ]	[p̚]	low
+|[[ผ]]	|ผ ผึ้ง	|pho phueng	|bee	|ph	| –	|[pʰ]	|–	|high|
+|[[ฝ]]	|ฝ ฝา	|fo fa	|lid	|f	 |–	|[f]	|–	|high|
+[[พ]]	พ พาน	pho phan	phan	ph	p	[pʰ]	[p̚]	low|
 [[ฟ]]	ฟ ฟัน	fo fan	teeth	f	p	[f]	[p̚]	low
 [[ภ]]	ภ สำเภา	pho sam-phao	junk	ph	p	[pʰ]	[p̚]	low
 [[ม]]	ม ม้า	mo ma	horse	m	m	[m]	[m]	|low|
