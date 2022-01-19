@@ -46,4 +46,4 @@ Alphabetic
 [[ห]]	[[ห หีบ]]	ho hip	chest, box	h	–	[h]	–	high
 [[ฬ]]	[[ฬ จุฬา]]	lo chu-la	kite	l	n	[l]	[n]	low
 [[อ]]	[[อ อ่าง]]	o ang	basin	–[g]	 –	[ʔ]	–	mid
-[[ฮ]]	[[ฮ นกฮูก]]	ho nok-huk	owl	h	 –	[h]	–	low
+|[[ฮ]]	|[[ฮ นกฮูก]]	|ho nok-huk	|owl	|h	| –	|[h]	|–	|low|
