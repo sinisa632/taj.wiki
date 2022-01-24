@@ -10,15 +10,15 @@ Alphabetic
 |ฅ[b]	|[[ฅ คน]]	|[[kho khon]]	|[[person]] (obsolete)	|kh	|k	|[kʰ]	|[k̚]	|low|
 |[[ฆ]]	|[[ฆ ระฆัง]]	|[[kho ra-khang]]	|[[bell]]	|[[kh]]	|k	|[kʰ]	|[k̚]	|low|
 |[[ง]]	|[[ง งู]]	|[[ngo ngu]]	|snake	|ng	|[[ng]]	|[ŋ]	|[ŋ]	|low|
-[[จ]]	จ จาน	[[cho chan]]	plate	ch	t	[tɕ]	[t̚]	mid
-[[ฉ]]	ฉ ฉิ่ง	[[cho ching]]	[[cymbals]]	ch	 –	[tɕʰ]	–	high
-[[ช]]	ช ช้าง	cho chang	[[elephant]]	[[ch]]	t	[tɕʰ]	[t̚]	low
-[[ซ]]	ซ โซ่	so so	chain	s	t	[s]	[t̚]	low
-[[ฌ]]	ฌ เฌอ	cho choe	tree	ch	 –	[tɕʰ]	–	low
-ญ[c]	ญ หญิง	yo ying	woman	y	n	[j]	[n]	low
-[[ฎ]]	ฎ ชฎา	do cha-da	headdress	d	t	[d]	[t̚]	mid
-[[ฏ]]	ฏ ปฏัก	to pa-tak	goad, javelin	t	t	[t]	[t̚]	mid
-ฐ[d]	ฐ ฐาน	tho than	pedestal	th	t	[tʰ]	[t̚]	high
+|[[จ]]	|[[จ จาน]]|	[[cho chan]]	|[[plate]]	|ch	|t	|[tɕ]	|[t̚]	|mid|
+|[[ฉ]]	|[[ฉ ฉิ่ง]]	|[[cho ching]]	|[[cymbals]]	|ch	 |–	|[tɕʰ]	|–	|high|
+|[[ช]]	|[[ช ช้าง]]	|[[cho chang]]	|[[elephant]]	|[[ch]]	|t	|[tɕʰ]	|[t̚]	|low|
+|[[ซ]]	|[[ซ โซ่]]	|[[so so]]	|[[chain]]	|s	|t	|[s]	|[t̚]	|low|
+|[[ฌ]]	|[[ฌ เฌอ]]	|[[cho choe]]	|[[tree]]	|ch	 |–	|[tɕʰ]	|–	|low|
+|ญ[c]	|[[ญ หญิง]]	|[[yo ying]]	|[[woman]]	|y	|n	|[j]	|[n]	|low|
+|[[ฎ]]	ฎ ชฎา	do cha-da	headdress	d	t	[d]	[t̚]	mid|
+|[[ฏ]]	ฏ ปฏัก	to pa-tak	goad, javelin	t	t	[t]	[t̚]	mid|
+|ฐ[d]	ฐ ฐาน	tho than	pedestal	th	t	[tʰ]	[t̚]	high|
 [[ฑ]]	ฑ มณโฑ	tho montho	Montho, character from Ramayana	th or d	t	[tʰ] or [d]	[t̚]	low
 [[ฒ]]	ฒ ผู้เฒ่า	tho phu-thao	elder	th	t	[tʰ]	[t̚]	low
 [[ณ]]	ณ เณร	no nen	samanera	n	n	[n]	[n]	low
